@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>QR Code Generator</h1>
+
+    <label for="url" class="label">Enter a URL</label>
+    <input id="url" type="url" placeholder="https://example.com" autocomplete="off">
+
+    <div class="controls">
+      <button id="generate" class="btn">Generate</button>
+      <a id="download" class="btn disabled" download="qrcode.png">Download PNG</a>
+    </div>
+
+    <div id="qrcode" class="qrcode" aria-live="polite"></div>
+
+    <p class="note">This app generates a QR code in your browser — nothing is sent to a server.</p>
+  </main>
+
+  <!-- qr code library (no build step required) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
